@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Primi — Поддержка / Support</title>
+<style>
+  :root { --text:#2b2b2b; --muted:#6b6b6b; --accent:#4a7c9b; --bg:#ffffff; --border:#e5e5e5; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; line-height:1.65; }
+  .wrap { max-width:820px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:1.7em; margin:0.4em 0; }
+  h2 { font-size:1.2em; margin-top:2em; border-bottom:1px solid var(--border); padding-bottom:6px; }
+  .meta { color:var(--muted); font-size:0.95em; }
+  .lang-switch { display:flex; gap:8px; margin:16px 0 8px; }
+  .lang-switch button { padding:6px 18px; border:1px solid var(--accent); background:transparent; color:var(--accent); border-radius:20px; cursor:pointer; font-size:0.95em; }
+  .lang-switch button.active { background:var(--accent); color:#fff; }
+  p.c { margin:10px 0; }
+  ul.d { list-style:none; padding-left:24px; margin:8px 0; }
+  ul.d li { margin:4px 0; }
+  ul.d li::before { content:"—\00a0"; margin-left:-24px; padding-right:8px; }
+  a { color:var(--accent); }
+  .mail-btn { display:inline-block; margin:12px 0; padding:10px 24px; background:var(--accent); color:#fff; border-radius:24px; text-decoration:none; }
+  .mail-btn:hover { opacity:0.9; }
+  #en { display:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="lang-switch">
+  <button id="btn-ru" class="active" onclick="setLang('ru')">Русский</button>
+  <button id="btn-en" onclick="setLang('en')">English</button>
+</div>
+
+<!-- ==================== RUSSIAN ==================== -->
+<div id="ru">
+
+<h1>Поддержка приложения Primi</h1>
+<p class="meta">Primi — дневник малыша: сон, рост и вес, заметки и напоминания. Данные хранятся локально на вашем устройстве.</p>
+
+<h2>Как связаться с нами</h2>
+<p class="c">Напишите нам на электронную почту — мы отвечаем на все обращения:</p>
+<p class="c"><a class="mail-btn" href="mailto:evolyta.tech@gmail.com?subject=Primi%20%E2%80%94%20%D0%BE%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B2%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D1%83">Написать в поддержку</a></p>
+<p class="c">Адрес: <a href="mailto:evolyta.tech@gmail.com">evolyta.tech@gmail.com</a></p>
+<p class="c">Также можно написать прямо из приложения: <b>Ещё → Приватность и помощь → Связаться с поддержкой</b> — в письмо автоматически добавятся технические сведения, которые помогут нам быстрее разобраться.</p>
+
+<h2>Что указать в обращении</h2>
+<ul class="d">
+  <li>описание проблемы или вопроса — что вы делали и что пошло не так;</li>
+  <li>модель устройства и версию операционной системы;</li>
+  <li>версию приложения (видна на экране «Ещё»);</li>
+  <li>по возможности — скриншот или запись экрана.</li>
+</ul>
+
+<h2>Частые вопросы</h2>
+<p class="c"><b>Где хранятся мои данные?</b> Дневник ребёнка хранится локально на вашем устройстве и не передаётся на наши серверы. Подробнее — в <a href="privacy-policy.html">Политике конфиденциальности</a>.</p>
+<p class="c"><b>Как сделать резервную копию?</b> В настройках приложения доступно резервное копирование в ваше личное облачное хранилище. Мы не имеем доступа к содержимому копий.</p>
+<p class="c"><b>Как удалить аккаунт и данные?</b> В настройках приложения есть функция удаления аккаунта. Также можно направить запрос на <a href="mailto:evolyta.tech@gmail.com">evolyta.tech@gmail.com</a> — ответим в течение 10 рабочих дней.</p>
+
+<h2>Документы</h2>
+<ul class="d">
+  <li><a href="privacy-policy.html">Политика конфиденциальности</a></li>
+  <li><a href="terms-of-use.html">Пользовательское соглашение</a></li>
+</ul>
+
+<h2>Разработчик</h2>
+<p class="c">Индивидуальный предприниматель Нарбут Алексей Павлович, e-mail: <a href="mailto:evolyta.tech@gmail.com">evolyta.tech@gmail.com</a>.</p>
+
+</div>
+
+<!-- ==================== ENGLISH ==================== -->
+<div id="en">
+
+<h1>Primi Support</h1>
+<p class="meta">Primi is a baby diary: sleep, growth measurements, notes, and reminders. Your data is stored locally on your device.</p>
+
+<h2>Contact us</h2>
+<p class="c">Email us — we reply to every message:</p>
+<p class="c"><a class="mail-btn" href="mailto:evolyta.tech@gmail.com?subject=Primi%20%E2%80%94%20support%20request">Email support</a></p>
+<p class="c">Address: <a href="mailto:evolyta.tech@gmail.com">evolyta.tech@gmail.com</a></p>
+<p class="c">You can also write directly from the app: <b>More → Privacy &amp; help → Contact support</b> — the email will automatically include technical details that help us investigate faster.</p>
+
+<h2>What to include</h2>
+<ul class="d">
+  <li>a description of the problem or question — what you did and what went wrong;</li>
+  <li>your device model and OS version;</li>
+  <li>the app version (shown on the "More" screen);</li>
+  <li>a screenshot or screen recording, if possible.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<p class="c"><b>Where is my data stored?</b> The child's diary is stored locally on your device and is not transferred to our servers. See the <a href="privacy-policy.html">Privacy Policy</a> for details.</p>
+<p class="c"><b>How do I back up my data?</b> The app settings offer backup to your personal cloud storage. We have no access to the content of backups.</p>
+<p class="c"><b>How do I delete my account and data?</b> The app settings include an account deletion feature. You can also send a request to <a href="mailto:evolyta.tech@gmail.com">evolyta.tech@gmail.com</a> — we respond within 10 business days.</p>
+
+<h2>Legal</h2>
+<ul class="d">
+  <li><a href="privacy-policy.html">Privacy Policy</a></li>
+  <li><a href="terms-of-use.html">Terms of Use</a></li>
+</ul>
+
+<h2>Developer</h2>
+<p class="c">Individual Entrepreneur Aleksei Pavlovich Narbut, e-mail: <a href="mailto:evolyta.tech@gmail.com">evolyta.tech@gmail.com</a>.</p>
+
+</div>
+
+<script>
+function setLang(l) {
+  document.getElementById('ru').style.display = l === 'ru' ? 'block' : 'none';
+  document.getElementById('en').style.display = l === 'en' ? 'block' : 'none';
+  document.getElementById('btn-ru').classList.toggle('active', l === 'ru');
+  document.getElementById('btn-en').classList.toggle('active', l === 'en');
+  document.documentElement.lang = l;
+}
+(function(){
+  var nav = (navigator.language || 'ru').toLowerCase();
+  if (nav.indexOf('ru') !== 0) setLang('en');
+})();
+</script>
+</div>
+</body>
+</html>
